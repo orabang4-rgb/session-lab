@@ -26,9 +26,11 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m uvicorn main:app --reload --port 8001
 ```
 
-## 접속 주소
+## 로컬 서버 접속 주소
 
 http://127.0.0.1:8001
+
+위 주소는 로컬 개발 환경에서 FastAPI 서버를 실행한 후 접속할 수 있습니다. 현재 프로젝트는 외부 서버에 배포되지 않은 교육용 실습 프로젝트입니다.
 
 ## 학습 기록
 
